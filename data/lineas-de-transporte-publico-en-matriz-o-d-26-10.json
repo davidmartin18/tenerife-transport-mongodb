@@ -1,0 +1,2623 @@
+{
+  "lineas": [
+    {
+      "linea_id": 1,
+      "linea_nombre": "TRANVIA L1",
+      "linea_abreviatura": null,
+      "linea_zona": "TRANVÍA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "MTSA"
+    },
+    {
+      "linea_id": 2,
+      "linea_nombre": "TRANVIA L2",
+      "linea_abreviatura": null,
+      "linea_zona": "TRANVÍA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "MTSA"
+    },
+    {
+      "linea_id": 10,
+      "linea_nombre": "10 - SANTA CRUZ -> AEROPUERTO TENERIFE SUR",
+      "linea_abreviatura": "10",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 11,
+      "linea_nombre": "11 - LA LAGUNA -> EL SAUZAL- POR C/EL CALVARIO DE ",
+      "linea_abreviatura": "11",
+      "linea_zona": "INTERURBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 12,
+      "linea_nombre": "12 - LA LAGUNA -> EL SAUZAL - POR ZONA CENTRO DE T",
+      "linea_abreviatura": "12",
+      "linea_zona": "INTERURBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 14,
+      "linea_nombre": "14 - SANTA CRUZ -> LA LAGUNA(POR LA CUESTA)",
+      "linea_abreviatura": "14",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 15,
+      "linea_nombre": "15 - SANTA CRUZ - LA LAGUNA(Express)     ",
+      "linea_abreviatura": "15",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 17,
+      "linea_nombre": "LA LAGUNA-LOS ANDENES-EL CARDONAL",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 18,
+      "linea_nombre": "18 - LA LAGUNA -> AÑAZA -  POR CENTROS COMERCIALES",
+      "linea_abreviatura": "18",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 19,
+      "linea_nombre": "LA LAGUNA-EL CARDONAL-SAN MATIAS",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 20,
+      "linea_nombre": "20 - SANTA CRUZ - AEROPUERTO NORTE",
+      "linea_abreviatura": "20",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 21,
+      "linea_nombre": "21 - TACORONTE ->STA. CATALINA-> PLAYA MESA DEL MA",
+      "linea_abreviatura": "21",
+      "linea_zona": "INTERURBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 23,
+      "linea_nombre": "23 - TACORONTE -> EL PRIS - POR EL CALVARIO Y GUAY",
+      "linea_abreviatura": "23",
+      "linea_zona": "INTERURBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 24,
+      "linea_nombre": "LAGUNA-V GUERRA-TEJINA POR  BOQUERON",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 26,
+      "linea_nombre": "26 - SANTA CRUZ-> LA LAGUNA (POR BARRIO LA SALUD Y",
+      "linea_abreviatura": "26",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 27,
+      "linea_nombre": "27 - SANTA CRUZ-> SALUD ALTO-> F.ESPAÑA-> LAGUNA(E",
+      "linea_abreviatura": "27",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 30,
+      "linea_nombre": "30- PUERTO DE LA CRUZ - AEROPUERTO NORTE",
+      "linea_abreviatura": "30",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 31,
+      "linea_nombre": "987",
+      "linea_abreviatura": null,
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 32,
+      "linea_nombre": "32 - FASNIA->PUNTA PRIETA -> LA SOMBRERA",
+      "linea_abreviatura": "32",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 33,
+      "linea_nombre": "33 - GÜIMAR -> FASNIA-> LA SOMBRERA  ",
+      "linea_abreviatura": "33",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 34,
+      "linea_nombre": "34 - EL TABLADO -> GRANADILLA DE ABONA POR FASNIA ",
+      "linea_abreviatura": "34",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 35,
+      "linea_nombre": "35 - GÜIMAR -> GRANADILLA DE ABONA  POR FASNIA Y A",
+      "linea_abreviatura": "35",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 36,
+      "linea_nombre": "36 - GÜIMAR -> GRANADILLA DE ABONA POR TF1 Y LOS R",
+      "linea_abreviatura": "36",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 37,
+      "linea_nombre": "37 - GÜIMAR -> LA CISNERA POR FASNIA Y ARICO",
+      "linea_abreviatura": "37",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 39,
+      "linea_nombre": "39 - GÜIMAR -> GRANADILLA DE ABONA POR TF1 Y EL TA",
+      "linea_abreviatura": "39",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 40,
+      "linea_nombre": "40- COSTA ADEJE - LOS CRISTIANOS - AEROPUERTO SUR",
+      "linea_abreviatura": "40",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 41,
+      "linea_nombre": "LA LAGUNA - LA ESPERANZA",
+      "linea_abreviatura": null,
+      "linea_zona": "TPTE. ESPERANZA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "TLE"
+    },
+    {
+      "linea_id": 42,
+      "linea_nombre": "LA LAGUNA - CENTRO PENITENCIARIO II",
+      "linea_abreviatura": null,
+      "linea_zona": "TPTE. ESPERANZA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "TLE"
+    },
+    {
+      "linea_id": 43,
+      "linea_nombre": "LLANO DEL MORO - AGUA GARCIA",
+      "linea_abreviatura": null,
+      "linea_zona": "TPTE. ESPERANZA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "TLE"
+    },
+    {
+      "linea_id": 50,
+      "linea_nombre": "50 - LA LAGUNA -> TEGUESTE -BAJAMAR- PUNTA DEL HID",
+      "linea_abreviatura": "50",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 51,
+      "linea_nombre": "51 - < > 57  CIRCULAR LA LAGUNA -> TEJINA - TACORO",
+      "linea_abreviatura": "51",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 52,
+      "linea_nombre": "52 - LA LAGUNA -> LAS TOSCAS->POR EL SOCORRO",
+      "linea_abreviatura": "52",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 53,
+      "linea_nombre": "LA LAGUNA-GUAMASA-GARIMBA",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 54,
+      "linea_nombre": "54 - LA LAGUNA -> RAVELO ->POR AGUA GARCÍA",
+      "linea_abreviatura": "54",
+      "linea_zona": "INTERURBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 55,
+      "linea_nombre": "55- LA LAGUNA - BARRANCO GRANDE",
+      "linea_abreviatura": "55",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 56,
+      "linea_nombre": "56 - LA LAGUNA -> BCO.GRANDE->POR LLANO DEL MORO",
+      "linea_abreviatura": "56",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 57,
+      "linea_nombre": "57 - < > 51  CIRCULAR LA LAGUNA -> TEJINA - TACORO",
+      "linea_abreviatura": "57",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 60,
+      "linea_nombre": "LA LAGUNA-LLANO EL MORO",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 62,
+      "linea_nombre": "LA LAGUNA->LA OROTAVA-> POR LA COMARCA DE ACENTEJO",
+      "linea_abreviatura": null,
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 70,
+      "linea_nombre": "LA LAGUNA-LAS MERCEDES (LAS CANTERAS)",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 71,
+      "linea_nombre": "LA LAGUNA-LAS MERCEDES(POR EL CAMINO)",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 73,
+      "linea_nombre": "LA LAGUNA-CRUZ DEL CARMEN",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 74,
+      "linea_nombre": "LA LAGUNA-EL BATAN",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 75,
+      "linea_nombre": "LA LAGUNA-CARBONERAS-TABORNO",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 76,
+      "linea_nombre": "76 - LA LAGUNA -> CARBONERAS -> AFUR",
+      "linea_abreviatura": "76",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 77,
+      "linea_nombre": "77 - LA LAGUNA -> EL BAILADERO -> POR LAS MERCEDES",
+      "linea_abreviatura": "77",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 100,
+      "linea_nombre": "100 - SANTA CRUZ -> PUERTO DE LA CRUZ (DIRECTA)",
+      "linea_abreviatura": "100",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 101,
+      "linea_nombre": "101 - LA LAGUNA -> LA OROTAVA(POR CTRA.GENENERAL)",
+      "linea_abreviatura": "101",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 102,
+      "linea_nombre": "102 - SANTA CRUZ -> PUERTO DE LA CRUZ (POR LAS ARE",
+      "linea_abreviatura": "102",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 103,
+      "linea_nombre": "103 - LA LAGUNA -> PUERTO DE LA CRUZ(POR EL BOTAN",
+      "linea_abreviatura": "103",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 104,
+      "linea_nombre": "104 - SANTA CRUZ -> PUERTO DE LA CRUZ (POR TACORON",
+      "linea_abreviatura": "104",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 105,
+      "linea_nombre": "105 - SANTA CRUZ -> PUNTA DEL HIDALGO-POR LA LAGUN",
+      "linea_abreviatura": "105",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 106,
+      "linea_nombre": "106 - SANTA CRUZ -> ICOD DE LOS VINOS(express)",
+      "linea_abreviatura": "106",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 107,
+      "linea_nombre": "107 - SANTA CRUZ -> BUENAVISTA( POR AEROPUERTO NOR",
+      "linea_abreviatura": "107",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 108,
+      "linea_nombre": "108 - SANTA CRUZ -> LA OROTAVA -> LOS REALEJOS",
+      "linea_abreviatura": "108",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 110,
+      "linea_nombre": "110 - SANTA CRUZ -> COSTA ADEJE (expess)",
+      "linea_abreviatura": "110",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 111,
+      "linea_nombre": "111 - SANTA CRUZ-> COSTA ADEJE",
+      "linea_abreviatura": "111",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 112,
+      "linea_nombre": "112 - SANTA CRUZ - LOS CRISTIANOS",
+      "linea_abreviatura": "112",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 114,
+      "linea_nombre": "114 - SANTA CRUZ -> ENLACE GÜÍMAR -> SAN ISIDRO",
+      "linea_abreviatura": "114",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 115,
+      "linea_nombre": "SANTA CRUZ - LAS GALLETAS",
+      "linea_abreviatura": null,
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 116,
+      "linea_nombre": "SANTA CRUZ-GRANADILLA(POR EL MEDANO)",
+      "linea_abreviatura": null,
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 120,
+      "linea_nombre": "120 - SANTA CRUZ -> GÜIMAR-POR CANDELARIA Y PUERTI",
+      "linea_abreviatura": "120",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 121,
+      "linea_nombre": "121-GÜIMAR->ARAFO->POLÍGONO DE GÜIMAR->CANDELARIA",
+      "linea_abreviatura": "121",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 122,
+      "linea_nombre": "122 - SANTA CRUZ ->LAS CALETILLAS-> CANDELARIA Y P",
+      "linea_abreviatura": "122",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 123,
+      "linea_nombre": "123 - SANTA CRUZ -> ARAYA-> POR LAS CALETILLAS Y C",
+      "linea_abreviatura": "123",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 124,
+      "linea_nombre": "124 - SANTA CRUZ -> GÜIMAR->POR CANDELARIA Y POLÍG",
+      "linea_abreviatura": "124",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 125,
+      "linea_nombre": "SANTA CRUZ-GRAN",
+      "linea_abreviatura": null,
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 126,
+      "linea_nombre": "126 - CANDELARIA - GUAJARA(UNIVERSIDAD) - H.U. LA ",
+      "linea_abreviatura": "126",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 127,
+      "linea_nombre": "127-GÜIMAR->CANDELARIA->BCO.HONDO->IGUESTE->ARAYA",
+      "linea_abreviatura": "127",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 128,
+      "linea_nombre": "128-SANTA CRUZ-LA HIDALGA-ARAFO-GUIMAR",
+      "linea_abreviatura": "128",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 130,
+      "linea_nombre": "SANTA CRUZ-VILL",
+      "linea_abreviatura": null,
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 131,
+      "linea_nombre": "131 - SANTA CRUZ -> IGUESTE DE CANDELARIA- POR LAS",
+      "linea_abreviatura": "131",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 137,
+      "linea_nombre": "137 - TACORONTE - LA LAGUNA",
+      "linea_abreviatura": "137",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 138,
+      "linea_nombre": "138 - SANTA CRUZ -> TABAIBA BAJA->POR RADAZUL",
+      "linea_abreviatura": "138",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 139,
+      "linea_nombre": "139 - SANTA CRUZ -> TABAIBA BAJA->POR RADAZUL ",
+      "linea_abreviatura": "139",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 140,
+      "linea_nombre": "S/C-ANAZA-ACORAN",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 141,
+      "linea_nombre": "S/C-ANAZA-B.CANGREJO",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 142,
+      "linea_nombre": "142 - SANTA CRUZ -> URB. AÑAZA-> URB. ACORÁN-> BAR",
+      "linea_abreviatura": "142",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 201,
+      "linea_nombre": "201 - INTERCAMBIADOR -> LA VERDELLADA -> INTERCAMB",
+      "linea_abreviatura": "201",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 203,
+      "linea_nombre": "203 - INT. -> S. LÁZARO-> TORNERO-> GAVIAS-> SAN B",
+      "linea_abreviatura": "203",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 204,
+      "linea_nombre": "204 - INT.-P. DEL CRISTO-EL BRONCO-LOMO LARGO-EL R",
+      "linea_abreviatura": "204",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 206,
+      "linea_nombre": "206 - LA VERDELLADA- PLAZA DEL CRISTO- RANCH",
+      "linea_abreviatura": "206",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 217,
+      "linea_nombre": "217 -INTERCAMBIADOR->LOS ANDENES-EL CARDONAL-H.U.C",
+      "linea_abreviatura": "217",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 218,
+      "linea_nombre": "218 - CIRCULAR INT.LL-> HUC-CARDONAL-LOSANDENES",
+      "linea_abreviatura": "218",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 219,
+      "linea_nombre": "219- INTERCAMBIADOR->EL CARDONAL->TACO->SAN MATIAS",
+      "linea_abreviatura": "219",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 224,
+      "linea_nombre": "224-INTERCAMBIADOR-V.GUERRA-TEJINA POR EL BOQUERON",
+      "linea_abreviatura": "224",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 228,
+      "linea_nombre": "228 - SANTA CRUZ -> LOS CAMPITOS-POR LA CUESTA ",
+      "linea_abreviatura": "228",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 229,
+      "linea_nombre": "SANTA CRUZ-LA C",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 230,
+      "linea_nombre": "SANTA CRUZ-LA LAG",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 231,
+      "linea_nombre": "231 - INTERCAMBIADOR-LA GALLEGA (DIRECTO) ",
+      "linea_abreviatura": "231",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 232,
+      "linea_nombre": "232 - SANTA CRUZ -> EL CARDONAL-LA GALLEGA ",
+      "linea_abreviatura": "232",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 233,
+      "linea_nombre": "233 - SANTA CRUZ -> EL CARDONAL ->FINCA ESPAÑA  ",
+      "linea_abreviatura": "233",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 238,
+      "linea_nombre": "238 - SANTA CRUZ -> SAN MATIAS - POR CHAMBERÍ ",
+      "linea_abreviatura": "238",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 253,
+      "linea_nombre": "253 -INTERCAMBIADOR -> GUAMASA -> GARIMBA ",
+      "linea_abreviatura": "253",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 260,
+      "linea_nombre": "260 - INTERCAMBIADOR ->LOS BALDÍOS-> EL CEN",
+      "linea_abreviatura": "260",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 270,
+      "linea_nombre": "270-INTERCAMBIADOR-LAS MERCEDES (POR LAS CANTERAS)",
+      "linea_abreviatura": "270",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 271,
+      "linea_nombre": "271-INTERCAMBIADOR-EL CAMINO-CRUZ DE ÁLAMOS-LAS ME",
+      "linea_abreviatura": "271",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 273,
+      "linea_nombre": "273-INTERCAMBIADOR->CRUZ DEL CARMEN(POR LAS MERCED",
+      "linea_abreviatura": "273",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 274,
+      "linea_nombre": "274 - INTERCAMBIADOR->EL BATÁN -> POR LAS MERCEDES",
+      "linea_abreviatura": "274",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 275,
+      "linea_nombre": "275- INTERCAMBIADOR -> LAS CARBONERAS - TABORNO",
+      "linea_abreviatura": "275",
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 310,
+      "linea_nombre": "310 - LA OROTAVA- UNIVERSIDAD - HOSPITALES",
+      "linea_abreviatura": "310",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 311,
+      "linea_nombre": "311 - SANTA CRUZ-BUENAVISTA",
+      "linea_abreviatura": "311",
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 325,
+      "linea_nombre": "325 - PUERTO DE LA CRUZ -> A. LOS GIGANTES- POR IC",
+      "linea_abreviatura": "325",
+      "linea_zona": "LARGO RECORRIDO N <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 330,
+      "linea_nombre": "330 - (CIRCUNVALACIÓN)LOS REALEJOS – SAN VICENTE –",
+      "linea_abreviatura": "330",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 335,
+      "linea_nombre": "335 - EL LOMO - PUERTO DE LA CRUZ",
+      "linea_abreviatura": "LOMO-PUERT",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 339,
+      "linea_nombre": "339 - PUERTO DE LA CRUZ -> REALEJO ALTO(CIRCUNVALA",
+      "linea_abreviatura": "339",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 341,
+      "linea_nombre": "341 - PARADOR DEL TEIDE->TELEFERICO->EL PORTILLO",
+      "linea_abreviatura": "PARTELPORT",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 342,
+      "linea_nombre": "342 - COSTA ADEJE ->CAÑADAS DEL TEIDE-> EL PORTILL",
+      "linea_abreviatura": "342",
+      "linea_zona": "LARGO RECORRIDO N <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 343,
+      "linea_nombre": "343 - PTO. CRUZ <->LOS CRISTIANOS(Por Aeropuertos ",
+      "linea_abreviatura": "343",
+      "linea_zona": "LARGO RECORRIDO N <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 344,
+      "linea_nombre": "344 - CRUZ SANTA - PUERTO CRUZ",
+      "linea_abreviatura": "344",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 345,
+      "linea_nombre": "345 - PTO. DE LA  CRUZ -> OROTAVA-AGUAMANSA  ",
+      "linea_abreviatura": "345",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 346,
+      "linea_nombre": "346 - ESTACIÓN LA OROTAVA - AGUAMANSA",
+      "linea_abreviatura": "ESTACIÓN L",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 347,
+      "linea_nombre": "347 - LA OROTAVA -> REALEJO ALTO - POR BENIJOS Y P",
+      "linea_abreviatura": "347",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 348,
+      "linea_nombre": "348 - PTO. CRUZ<->EL PORTILLO<->CAÑADAS DEL TEIDE",
+      "linea_abreviatura": "348",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 350,
+      "linea_nombre": "350 - PTO. CRUZ -> LA OROTAVA ->POR LAS ARENAS Y C",
+      "linea_abreviatura": "350",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 351,
+      "linea_nombre": "351 - PTO. DE LA CRUZ -> OROTAVA",
+      "linea_abreviatura": "351",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 352,
+      "linea_nombre": "352 - CIRCUNVALACIÓN OROTAVA -> REALEJOS",
+      "linea_abreviatura": "352",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 353,
+      "linea_nombre": "353 - CIRCUNVALACIÓN REALEJOS -> OROTAVA",
+      "linea_abreviatura": "353",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 354,
+      "linea_nombre": "354 - REALEJOS >ICOD DE LOS VINOS ->POR LA GUANCHA",
+      "linea_abreviatura": "354",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 355,
+      "linea_nombre": "355 - BUENAVISTA -> MASCA -> VALLE SANTIAGO  ",
+      "linea_abreviatura": "355",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 357,
+      "linea_nombre": "357 - ESTACIÓN DE ICOD->AVDA.PRÍNCIPES DE ESPAÑA->",
+      "linea_abreviatura": "357",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 358,
+      "linea_nombre": "358 - ICOD DE LOS VINOS -> SANTA BÁRBARA  ",
+      "linea_abreviatura": "358",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 360,
+      "linea_nombre": "360 - ICOD DE LOS VINOS -> PUERTO DE ERJOS ",
+      "linea_abreviatura": "360",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 362,
+      "linea_nombre": "362 - ICOD DE LOS VINOS -> PLAYA SAN MARCOS  ",
+      "linea_abreviatura": "362",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 363,
+      "linea_nombre": "363 - PUERTO CRUZ -> BUENAVISTA ->POR ICOD ",
+      "linea_abreviatura": "363",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 364,
+      "linea_nombre": "364 - ICOD ->HOSPITAL DEL NORTE->LA GUANCHA -> S. ",
+      "linea_abreviatura": "364",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 365,
+      "linea_nombre": "365 - BUENAVISTA -> MASCA",
+      "linea_abreviatura": "365",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 366,
+      "linea_nombre": "366 - BUENAVISTA <->EL PALMAR<-> LAS PORTELAS ",
+      "linea_abreviatura": "366",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 367,
+      "linea_nombre": "367 - ICOD - PUERTO DE LA CRUZ",
+      "linea_abreviatura": "ICOD-PUERT",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 368,
+      "linea_nombre": "368 - ICOD - BUENAVISTA",
+      "linea_abreviatura": "368",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 369,
+      "linea_nombre": "369 - BUENAVISTA - PUNTA DE TENO",
+      "linea_abreviatura": "369",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 372,
+      "linea_nombre": "372 - LAS DEHESAS->SAN ANTONIO->LA OROTAVA",
+      "linea_abreviatura": "372",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 373,
+      "linea_nombre": "373 - LAS DEHESAS - LA FLORIDA - CAMINO POLO- LA P",
+      "linea_abreviatura": "373",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 376,
+      "linea_nombre": "376 - LAS DEHESAS-PLAYA DE EL RINCÓN-LAS DEHESAS  ",
+      "linea_abreviatura": "376",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 380,
+      "linea_nombre": "380 - LA CORUJERA -> TIGAIGA - POR LA OROTAVA",
+      "linea_abreviatura": "380",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 381,
+      "linea_nombre": "381 - PLAZA REYES CATÓLICOS- PUNTA BRAVA(LORO PARQ",
+      "linea_abreviatura": "381",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 382,
+      "linea_nombre": "382 - PLAZA REYES CATÓLICOS- Bº SAN ANTONIO-POR PL",
+      "linea_abreviatura": "382",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 383,
+      "linea_nombre": "383 - PUERTO DE LA CRUZ -> LA VERA - POR LAS ARENA",
+      "linea_abreviatura": "383",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 385,
+      "linea_nombre": "385 - PUERTO DE LA CRUZ->DURAZNO-BOTANICO-ESTACION",
+      "linea_abreviatura": "385",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 390,
+      "linea_nombre": "390->PUERTO CRUZ -> REALEJO ALTO - POR LA MONTAÑA",
+      "linea_abreviatura": "390",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 391,
+      "linea_nombre": "391 - PUERTO DE LA CRUZ -> REALEJO ALTO ->POR SAN ",
+      "linea_abreviatura": "391",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 392,
+      "linea_nombre": "392 - ICOD DE LOS VINOS -> PUERTO DE ERJOS - POR E",
+      "linea_abreviatura": "392",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 401,
+      "linea_nombre": "401 - GRANADILLA -> CHARCO DEL PINO -> EL DRAGUITO",
+      "linea_abreviatura": "401",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 402,
+      "linea_nombre": "402 - GRANADILLA->CHIMICHE->EL DESIERTO-AVDA.ABONA",
+      "linea_abreviatura": "402",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 403,
+      "linea_nombre": "403 - SAN ISIDRO->AVDA. ABONA->LOS CARDONES->ATOGO",
+      "linea_abreviatura": "403",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 404,
+      "linea_nombre": "404 - SAN ISIDRO -> MONTAÑA PELADA -> LOS ABRIGOS",
+      "linea_abreviatura": "404",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 405,
+      "linea_nombre": "405 - GRANADILLA-> CRUZ TEA-> GRANADILLA->VICACARO",
+      "linea_abreviatura": "405",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 408,
+      "linea_nombre": "408 - GRANADILLA -> SAN ISIDRO -> EL MÉDANO",
+      "linea_abreviatura": "408",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 409,
+      "linea_nombre": "409 - SAN MIGUEL -> GRANADILLA ->SAN ISIDRO -> EL ",
+      "linea_abreviatura": "409",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 410,
+      "linea_nombre": "410 - IES GRANADILLA ->SAN ISIDRO -> EL MÉDANO-> L",
+      "linea_abreviatura": "410",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 411,
+      "linea_nombre": "411 - GRANADILLA ->SAN ISIDRO -> EL MÉDANO-> MONTA",
+      "linea_abreviatura": "411",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 412,
+      "linea_nombre": "412 - GRANADILLA -> ROTONDA TF-1 SAN ISIDRO",
+      "linea_abreviatura": "412",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 415,
+      "linea_nombre": "415 - EL FRAILE -> AEROPUERTO SUR -> SAN ISIDRO PO",
+      "linea_abreviatura": "415",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 416,
+      "linea_nombre": "416 - GRANADILLA -> LOS CRISTIANOS",
+      "linea_abreviatura": "416",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 417,
+      "linea_nombre": "417 - COSTA ADEJE -> GUÍA DE ISORA  ",
+      "linea_abreviatura": "417",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 418,
+      "linea_nombre": "418 -ESTACIÓN COSTA ADEJE-LOS CRISTIANOS-VALLE SAN",
+      "linea_abreviatura": "418",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 419,
+      "linea_nombre": "419 - IES GRANADILLA -> LA ESCALONA",
+      "linea_abreviatura": "419",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 420,
+      "linea_nombre": "420 - COSTA ADEJE (ESTACIÓN) -> VALLE SAN LORENZO",
+      "linea_abreviatura": "420",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 421,
+      "linea_nombre": "421 - VALLE SAN LORENZO -> CAMELLA -> CABO BLANCO ",
+      "linea_abreviatura": "421",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 424,
+      "linea_nombre": "424 - LOS CRISTIANOS -> EL DUQUE",
+      "linea_abreviatura": "424",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 430,
+      "linea_nombre": "430 - GRANADILLA -> SAN ISIDRO -VILLA DE ARICO-EL ",
+      "linea_abreviatura": "430",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 431,
+      "linea_nombre": "PORIS DE ABONA-COSTA ARICO-LAS MARETAS",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 447,
+      "linea_nombre": "447 - LOS CRISTIANOS ->COSTA ADEJE ->EL CERCO ->AD",
+      "linea_abreviatura": "447",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 448,
+      "linea_nombre": "448 - ADEJE (EL CERCO-LAS TORRES) -> LA CALETA",
+      "linea_abreviatura": "448",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 449,
+      "linea_nombre": "449 - CIRCULAR EL CERCO -> TAUCHO -> TIJOCO",
+      "linea_abreviatura": "CICERTAUTI",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 450,
+      "linea_nombre": "450 - COSTA ADEJE -> SAN ISIDRO",
+      "linea_abreviatura": "450",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 451,
+      "linea_nombre": "451-COSTA ADEJE - AEROPUERTO S",
+      "linea_abreviatura": "451",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 452,
+      "linea_nombre": "452 - LA CALETA->COSTA ADEJE->SAN ISIDRO->EL RISCO",
+      "linea_abreviatura": "452",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 455,
+      "linea_nombre": "FAÑABÉ PLAZA->COSTA ADEJE(ESTACIÓN)->CRISTIA",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 460,
+      "linea_nombre": "460 - ICOD DE LOS VINOS -> COSTA ADEJE - POR GUÍA ",
+      "linea_abreviatura": "460",
+      "linea_zona": "LARGO RECORRIDO N <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 461,
+      "linea_nombre": "461 - ACANTILADO DE LOS GIGANTES -> ARGUAYO",
+      "linea_abreviatura": "461",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 462,
+      "linea_nombre": "462 - GUIA DE ISORA -> A. LOS GIGANTES - POR TAMAI",
+      "linea_abreviatura": "462",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 463,
+      "linea_nombre": "463 - GRANADILLA-LOS BLANQUITOS-CHIMICHE ",
+      "linea_abreviatura": "463",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 464,
+      "linea_nombre": "464 - ICOD DE LOS VINOS -> COSTA ADEJE - DIRECTA",
+      "linea_abreviatura": "464",
+      "linea_zona": "LARGO RECORRIDO N <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 467,
+      "linea_nombre": "467 - COSTA ADEJE -> LAS GALLETAS ->POR LOS CRISTI",
+      "linea_abreviatura": "467",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 468,
+      "linea_nombre": "468 - PARQUE LA REINA->LAS GALLETAS->PARQUE LA REI",
+      "linea_abreviatura": "468",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 470,
+      "linea_nombre": "470 - LOS CRISTIANOS -  EL MÉDANO ",
+      "linea_abreviatura": "470",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 471,
+      "linea_nombre": "471 - LOS CRISTIANOS - ESTACIÓN COSTA ADEJE - PLAY",
+      "linea_abreviatura": "471",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 472,
+      "linea_nombre": "LOS CRISTIANOS-PLAYA PARAISO-CALLAO SALVAJE",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 473,
+      "linea_nombre": "473 - LOS CRISTIANOS-> LOS GIGANTES- POR ADEJE  ",
+      "linea_abreviatura": "473",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 474,
+      "linea_nombre": "474 - GRANADILLA -> LA ESCALONA",
+      "linea_abreviatura": "474",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 475,
+      "linea_nombre": "475 - GRANADILLA -> CRUZ DE TEA -> GRANADILLA",
+      "linea_abreviatura": "475",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 477,
+      "linea_nombre": "477 - ESTACIÓN COSTA ADEJE->LOS GIGANTES(DIRECTO)",
+      "linea_abreviatura": "477",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 480,
+      "linea_nombre": "480 - ARONA -> LOS CRISTIANOS-POR LA CAMELLA ",
+      "linea_abreviatura": "480",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 482,
+      "linea_nombre": "482 - LOS CRISTIANOS->VILAFLOR- POR ARONA",
+      "linea_abreviatura": "482",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 483,
+      "linea_nombre": "483 - LOS CRISTIANOS -> LOS ABRIGOS",
+      "linea_abreviatura": "483",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 484,
+      "linea_nombre": "484 - GRANADILLA ->LAS CHAFIRAS",
+      "linea_abreviatura": "484",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 485,
+      "linea_nombre": "GRANADILLA-EL SALTO",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 486,
+      "linea_nombre": "486 - GRANADILLA -> SAN MIGUEL -> EL FRAILE",
+      "linea_abreviatura": "486",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 487,
+      "linea_nombre": "487 - LOS CRISTIANOS - TF1 - CHAFIRAS - ABRIGOS",
+      "linea_abreviatura": "487",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 490,
+      "linea_nombre": "490 - GUÍA DE ISORA-VERA DE ERQUES, POR TEJINA DE ",
+      "linea_abreviatura": "490",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 492,
+      "linea_nombre": "492 - GUÍA DE ISORA-CHIO, POR CHIGUERGUE",
+      "linea_abreviatura": "492",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 493,
+      "linea_nombre": "493 - GUIA DE ISORA -> A. LOS GIGANTES-POR ALCALÁ ",
+      "linea_abreviatura": "493",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 494,
+      "linea_nombre": "494 - GUÍA DE ISORA (C/ DEl CAMPO)-> LOS GIGANTES ",
+      "linea_abreviatura": "494",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 522,
+      "linea_nombre": "522 - LA LAGUNA - CANDELARIA",
+      "linea_abreviatura": "522",
+      "linea_zona": "INTERURBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 526,
+      "linea_nombre": "MERCATENERIFE-PORTADA DEL DUQUE (PEREGRINACIÓN)",
+      "linea_abreviatura": "MERCA",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 529,
+      "linea_nombre": "529 - IZAÑA-CANDELARIA (PEREGRINACION)",
+      "linea_abreviatura": "IZAÑA CAND",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 530,
+      "linea_nombre": "530 - GÜIMAR - POLÍGONO DE GÜIMAR(BAJADA SOCORRO)",
+      "linea_abreviatura": "SOCORRO",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 535,
+      "linea_nombre": "GUIMAR - GRANADILLA (CTRA. GRAL.)",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 546,
+      "linea_nombre": "546 - REALEJO ALTO->REALEJO BAJO->SAN AGUSTÍN-> PL",
+      "linea_abreviatura": "546",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 602,
+      "linea_nombre": "602 - LANZADERA ULL: PUERTO CRUZ -> CAMPUS GUAJARA",
+      "linea_abreviatura": "602",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 605,
+      "linea_nombre": "605 - LANZADERA ULL: LA OROTAVA - CAMPUS GUAJARA",
+      "linea_abreviatura": "605",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 606,
+      "linea_nombre": "606 - LANZADERA ULL: ICOD -> CAMPUS GUAJARA",
+      "linea_abreviatura": "606",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 608,
+      "linea_nombre": "608 - LANZADERA ULL: LOS REALEJOS-> CAMPUS GUAJARA",
+      "linea_abreviatura": "608",
+      "linea_zona": "ZONA NORTE",
+      "zona_grupo": "ZONA NORTE",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 610,
+      "linea_nombre": "610 - CIRCUITO UNIVERSITARIO DE LA LAGUNA ",
+      "linea_abreviatura": "610",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 611,
+      "linea_nombre": "611 - LANZADERA ULL: SUR -> CAMPUS GUAJARA",
+      "linea_abreviatura": "611",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 701,
+      "linea_nombre": "SANTA CRUZ-PUERTO DE LA CRUZ(NOC)",
+      "linea_abreviatura": null,
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 704,
+      "linea_nombre": "SANTA CRUZ-PUERTO CRUZ (NOCTURNO)",
+      "linea_abreviatura": null,
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 705,
+      "linea_nombre": "SANTA CRUZ-PUNTA DEL HIDALGO (NOC)",
+      "linea_abreviatura": null,
+      "linea_zona": "LARGO RECORRIDO C <-> N",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 711,
+      "linea_nombre": "711 - SANTA CRUZ ->AEROPUERTO SUR - LOS CRISTIANOS",
+      "linea_abreviatura": "711",
+      "linea_zona": "LARGO RECORRIDO C <-> S",
+      "zona_grupo": "LARGO RECORRIDO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 714,
+      "linea_nombre": "714 - SANTA CRUZ - LAGUNA (NOCTURNO)",
+      "linea_abreviatura": "714",
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 715,
+      "linea_nombre": "SANTA CRUZ - LA LAGUNA - GUAMASA",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 737,
+      "linea_nombre": "SANTA CRUZ - TACORONTE (NOCTURNO)",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 810,
+      "linea_nombre": "S. ESCOLAR",
+      "linea_abreviatura": null,
+      "linea_zona": "ESCOLAR",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 815,
+      "linea_nombre": "EVENTOS",
+      "linea_abreviatura": "EVENTOS",
+      "linea_zona": "INTERURBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 880,
+      "linea_nombre": "880 - LANZADERA LAS CHAFIRAS",
+      "linea_abreviatura": "880",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 883,
+      "linea_nombre": "883 - LANZADERA PARQUE LA REINA",
+      "linea_abreviatura": "880",
+      "linea_zona": "ZONA SUR",
+      "zona_grupo": "ZONA SUR",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 900,
+      "linea_nombre": "LINEA DE TRASBORDO",
+      "linea_abreviatura": null,
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 901,
+      "linea_nombre": "901 - INTERCAMBIADOR - B.SALUD (CUESTA PIEDRA) (PO",
+      "linea_abreviatura": "901",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 902,
+      "linea_nombre": "902 - INTERCAMBIADOR- PLAZA LOS PATOS - BARRIO NUE",
+      "linea_abreviatura": "902",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 903,
+      "linea_nombre": "903 - MUELLE NORTE - RAMBLAS - GARCÍA ESCÁMEZ - MO",
+      "linea_abreviatura": "903",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 904,
+      "linea_nombre": "904 - PLAZA WEYLER-PUENTE ZURITA-LA SALUD-VUELT",
+      "linea_abreviatura": "904",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 905,
+      "linea_nombre": "905 - MUELLE NORTE - OFRA",
+      "linea_abreviatura": "905",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 906,
+      "linea_nombre": "906 - INTERCAMBIADOR -> BARRIO LA SALUD(CUESTA PIE",
+      "linea_abreviatura": "906",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 908,
+      "linea_nombre": "908 - INTERCAMBIADOR -> BARRIO DE OFRA-LAS RETAMAS",
+      "linea_abreviatura": "908",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 909,
+      "linea_nombre": "909 - INTERCAMBIADOR -> BARRIO DE LA ALEGRÍA ",
+      "linea_abreviatura": "909",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 910,
+      "linea_nombre": "910 - INTERCAMBIADOR -> SAN ANDRÉS->PLAYA DE LAS T",
+      "linea_abreviatura": "910",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 911,
+      "linea_nombre": "911 - MUELLE NORTE - RAMBLAS - CRUZ DEL SEÑOR - BA",
+      "linea_abreviatura": "911",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 912,
+      "linea_nombre": "912 - INTERCAMBIADOR -> IFARA-> LOS CAMPITOS  ",
+      "linea_abreviatura": "912",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 914,
+      "linea_nombre": "914 - INTERCAMBIADOR -> PLAZA WEYLER-> C/EL PILAR-",
+      "linea_abreviatura": "914",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 915,
+      "linea_nombre": "915 - INTERCAMBIADOR -> CAMINO DEL HIERRO -> OFRA",
+      "linea_abreviatura": "915",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 916,
+      "linea_nombre": "916 - INTERCAMBIADOR ->MARÍA JIMÉMEZ-> LOS VALLES ",
+      "linea_abreviatura": "916",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 917,
+      "linea_nombre": "917 - INTERCAMBIADOR -> VALLESECO(LA QUEBRADA)",
+      "linea_abreviatura": "917",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 919,
+      "linea_nombre": "919 - INTERCAMBIADOR - B. LA SALUD - CUESTA PIEDRA",
+      "linea_abreviatura": "919",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 920,
+      "linea_nombre": "920 - INTERCAMBIADOR - PLAZA DE ESPAÑA - LA MARINA",
+      "linea_abreviatura": "920",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 921,
+      "linea_nombre": "921 - INTERCAMBIADOR ->AVENIDA REYES CATÓLICOS-> I",
+      "linea_abreviatura": "921",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 923,
+      "linea_nombre": "923 - MUELLE NORTE -> RAMBLAS -> MORADITAS (PARTE ",
+      "linea_abreviatura": "923",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 932,
+      "linea_nombre": "932 - INTERCAMBIADOR - CEMENTERIO",
+      "linea_abreviatura": "932",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 933,
+      "linea_nombre": "933 - TACO - BCO. GRANDE - CRUCE STA. MARIA - EL T",
+      "linea_abreviatura": "933",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 934,
+      "linea_nombre": "934 - CIRCULAR INTERCAMBIADOR - TACO - ST",
+      "linea_abreviatura": "934",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 935,
+      "linea_nombre": "935 - INTERCAMBIADOR SANTA CRUZ - URB. AÑAZA - ALI",
+      "linea_abreviatura": "935",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 936,
+      "linea_nombre": "936 - CIRCULAR INTERCAMBIADOR -AÑAZA-STA.",
+      "linea_abreviatura": "936",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 937,
+      "linea_nombre": "937 - SANTA CRUZ(Intercambiador) ->TACO-> TINCER->",
+      "linea_abreviatura": "937",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 939,
+      "linea_nombre": "939 - TACO - EL SOBRADILLO - LLANO DEL MORO",
+      "linea_abreviatura": "939",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 940,
+      "linea_nombre": "940 - INTERCAMBIADOR - URB.ACORÁN - URB. COSTANERA",
+      "linea_abreviatura": "940",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 941,
+      "linea_nombre": "941 - INTERCAMBIADOR - URB. AÑAZA - ACORAN - BOCA ",
+      "linea_abreviatura": "941",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 944,
+      "linea_nombre": "944 - EL TABLERO - LA GALLEGA - AVDA.HESPERIDES - ",
+      "linea_abreviatura": "944",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 945,
+      "linea_nombre": "945 - SANTA CRUZ - SAN ANDRES - IGUESTE DE SAN AND",
+      "linea_abreviatura": "945",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 946,
+      "linea_nombre": "946 - SANTA CRUZ - SAN ANDRES - TAGANANA - ALMÁCIG",
+      "linea_abreviatura": "946",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 947,
+      "linea_nombre": "947 - INTERCAMBIADOR - SAN ANDRES - BAILADERO - CH",
+      "linea_abreviatura": "947",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 948,
+      "linea_nombre": "948 - AZANOS -  PLAYA DE ALMÁCIGA - BENIJO",
+      "linea_abreviatura": "948",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 970,
+      "linea_nombre": "970 - INTERCAMBIADOR -> SAN ANDRÉS (NOCTURNO)",
+      "linea_abreviatura": "970",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 971,
+      "linea_nombre": "971 - INTERCAMBIADOR - BARRIO SALUD - OFRA (NOCTUR",
+      "linea_abreviatura": "971",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 972,
+      "linea_nombre": "972 - INTERCAMBIADOR - B. SALUD (CUESTA PIEDRA) (N",
+      "linea_abreviatura": "972",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 974,
+      "linea_nombre": "974 - SANTA CRUZ - SANTA MARÍA - AÑAZA (NOCTURNO)",
+      "linea_abreviatura": "974",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 975,
+      "linea_nombre": "975 - SANTA CRUZ - > LA GALLEGA (NOCTURNO)",
+      "linea_abreviatura": "975",
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 1000,
+      "linea_nombre": "1000 - TRAYECTOS EN VACÍO",
+      "linea_abreviatura": "888",
+      "linea_zona": "TRAYECTOS VACÍOS",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 8001,
+      "linea_nombre": "AYUNTAMIENTO-BARRANCO HONDO",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8002,
+      "linea_nombre": "AYUNTAMIENTO-IGUESTE",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8003,
+      "linea_nombre": "AYUNTAMIENTO-ARAYA",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8004,
+      "linea_nombre": "AYUNTAMIENTO-CUEVECITAS",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8005,
+      "linea_nombre": "AYUNTAMIENTO-MALPAIS",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8007,
+      "linea_nombre": "URB. CIRCULAR DE COSTA",
+      "linea_abreviatura": "8007",
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8101,
+      "linea_nombre": "REALEJOS-MONTAÑETA",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8102,
+      "linea_nombre": "ICOD ALTO(CIRCUITO)",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8103,
+      "linea_nombre": "LLANADAS-P.BLANCO",
+      "linea_abreviatura": null,
+      "linea_zona": "TAXI",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8301,
+      "linea_nombre": "BARROSO-PINO ALTO",
+      "linea_abreviatura": "8301",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8302,
+      "linea_nombre": "BARROSO-AGUAMANSA",
+      "linea_abreviatura": "8302",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8303,
+      "linea_nombre": "BENIJOS-CHASNA",
+      "linea_abreviatura": "8303",
+      "linea_zona": null,
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 8900,
+      "linea_nombre": "A Demanda Fasnia-Arico-Güímar",
+      "linea_abreviatura": "8900",
+      "linea_zona": "A DEMANDA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9400,
+      "linea_nombre": "PARKING  S/C",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9401,
+      "linea_nombre": "PARKING 1 CAJERO AUTOMATICO S/C",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9402,
+      "linea_nombre": "PARKING 2 CAJERO AUTOMATICO S/C",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9403,
+      "linea_nombre": "PARKING 3 CAJERO AUTOMATICO S/C",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9404,
+      "linea_nombre": "PARKING ANCHIETA",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9406,
+      "linea_nombre": "(ten+Movil) Tarifa Metropolitana  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "ZONA METROPOLITANA",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "CABILDO",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 9407,
+      "linea_nombre": "(ten+Movil) Ttes.La Esperanza (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "TPTE. ESPERANZA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9408,
+      "linea_nombre": "(ten+Movil) Ttes.La Esperanza (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "TPTE. ESPERANZA",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9409,
+      "linea_nombre": "(ten+Movil) Largo Recorrido Norte  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "OTRO",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9410,
+      "linea_nombre": "(ten+Movil) Abonos Temporales  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "OTRO",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9411,
+      "linea_nombre": "(ten+Movil) PK LLG (VAO)",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9412,
+      "linea_nombre": "(ten+Movil) PK SC (VAO)",
+      "linea_abreviatura": null,
+      "linea_zona": "PARKING",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9413,
+      "linea_nombre": "(ten+Movil) Tarifa Urbanas LaLaguna  (QR Conductor",
+      "linea_abreviatura": null,
+      "linea_zona": "URBANO LL",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO LL",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 9414,
+      "linea_nombre": "(ten+Movil) Tarifa Tempranera  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "OTRO",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9415,
+      "linea_nombre": "(ten+Movil) Tarifa Norte  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "OTRO",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9416,
+      "linea_nombre": "(ten+Movil) Tarifa Sur  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "OTRO",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9417,
+      "linea_nombre": "(ten+Movil) Tarifa Sur  (QR Conductor)",
+      "linea_abreviatura": null,
+      "linea_zona": "OTRO",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 9418,
+      "linea_nombre": "(ten+Movil) Tarifa Urbanas Sta Cruz  (QR Conductor",
+      "linea_abreviatura": null,
+      "linea_zona": "URBANO SC",
+      "zona_grupo": "ZONA CENTRO",
+      "linea_grupo_tipologia": "URBANO SC",
+      "linea_empresa": "TITSA"
+    },
+    {
+      "linea_id": 197,
+      "linea_nombre": "PRUEBAS 1",
+      "linea_abreviatura": null,
+      "linea_zona": "PRUEBAS",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 198,
+      "linea_nombre": "PRUEBAS 2",
+      "linea_abreviatura": null,
+      "linea_zona": "PRUEBAS",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    },
+    {
+      "linea_id": 199,
+      "linea_nombre": "PRUEBAS 3",
+      "linea_abreviatura": null,
+      "linea_zona": "PRUEBAS",
+      "zona_grupo": "OTRO",
+      "linea_grupo_tipologia": "OTRO",
+      "linea_empresa": "OTRO"
+    }
+  ]
+}
